@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "eu.plgc.kiwirush",
+      "sha256_cert_fingerprints": [
+        "25:E5:3E:4D:E2:96:0D:62:8E:A1:47:3D:B5:31:03:51:7A:E8:53:75:F1:D0:8D:47:B3:82:40:00:DA:5D:DB:00",
+        "85:59:E0:E1:26:04:F1:17:47:48:E4:F8:1E:2D:3F:6F:5A:83:9A:D4:EE:1F:DE:F2:B8:65:07:A5:6C:BB:92:30"
+      ]
+    }
+  }
+]
